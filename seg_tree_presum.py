@@ -57,5 +57,6 @@ N = len(P)
 
 seg = SegTreePresum(P)
 
-print(seg.query(1, N))
-
+print(seg.query(0, N))
+print(seg.add(0, 5))
+print(seg.query(0, N))
