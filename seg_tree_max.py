@@ -1,4 +1,4 @@
-class SegTree:
+class SegTreeMax:
     def __init__(self, A):
         n = len(A)
 
@@ -48,9 +48,9 @@ class SegTree:
 
         return ans
 
-P = [5, 2, 3, 1, 6]
+P = [5, 2, 3, 1, 1]
 N = len(P)
 
-seg = SegTree(P)
+seg = SegTreeMax(P)
 
 print(seg.query(1, N))
