@@ -1,7 +1,7 @@
 my_dict = {"apple": 100, "banana": 200, "orange": 150}
 
 del my_dict["banana"]
-print(my_dict)
+print(len(my_dict), my_dict)
 exit()
 
 for value in my_dict.values():
