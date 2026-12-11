@@ -1,3 +1,3 @@
-dice = list(range(1, 13))
+dice = list(range(1, 6))
 from itertools import permutations
-print(len(list(permutations(dice))))
+print(list(permutations(dice)))
