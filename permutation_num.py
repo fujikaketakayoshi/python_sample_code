@@ -7,7 +7,7 @@ def permutation_num(n, k):
 	return result
 
 
-N = 12
-K = 12
+N = 8
+K = 8
 
 print(permutation_num(N, K))
